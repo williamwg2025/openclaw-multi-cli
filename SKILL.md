@@ -4,6 +4,7 @@ displayName: OpenClaw多平台CLI工具
 version: 1.2.0
 author: OpenClaw Team
 license: MIT
+acceptLicenseTerms: true
 tags:
   - openclaw
   - 爬取
