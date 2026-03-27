@@ -1,0 +1,7 @@
+{
+    "browser_type": "chromium",
+    "headless": true,
+    "user_data_dir": "~/.config/openclaw/chrome-data",
+    "default_format": "json",
+    "timeout": 30000
+}
